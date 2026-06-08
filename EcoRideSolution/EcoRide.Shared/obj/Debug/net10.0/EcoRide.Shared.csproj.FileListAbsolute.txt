@@ -1,0 +1,12 @@
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Shared\bin\Debug\net10.0\EcoRide.Shared.deps.json
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Shared\bin\Debug\net10.0\EcoRide.Shared.dll
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Shared\bin\Debug\net10.0\EcoRide.Shared.pdb
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Shared\obj\Debug\net10.0\EcoRide.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Shared\obj\Debug\net10.0\EcoRide.Shared.AssemblyInfoInputs.cache
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Shared\obj\Debug\net10.0\EcoRide.Shared.AssemblyInfo.cs
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Shared\obj\Debug\net10.0\EcoRide.Shared.csproj.CoreCompileInputs.cache
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Shared\obj\Debug\net10.0\EcoRide.Shared.sourcelink.json
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Shared\obj\Debug\net10.0\EcoRide.Shared.dll
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Shared\obj\Debug\net10.0\refint\EcoRide.Shared.dll
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Shared\obj\Debug\net10.0\EcoRide.Shared.pdb
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Shared\obj\Debug\net10.0\ref\EcoRide.Shared.dll

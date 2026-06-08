@@ -1,0 +1,5 @@
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\AppHost1\obj\Debug\net8.0\AppHost1.GeneratedMSBuildEditorConfig.editorconfig
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\AppHost1\obj\Debug\net8.0\AppHost1.AssemblyInfoInputs.cache
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\AppHost1\obj\Debug\net8.0\AppHost1.AssemblyInfo.cs
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\AppHost1\obj\Debug\net8.0\AppHost1.csproj.CoreCompileInputs.cache
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\AppHost1\obj\Debug\net8.0\AppHost1.sourcelink.json

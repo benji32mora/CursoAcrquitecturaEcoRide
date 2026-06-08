@@ -1,0 +1,199 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.infrastructure\\persistence\\outbox\\processoutboxmessagesjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|solutionrelative:ecoride.infrastructure\\persistence\\outbox\\processoutboxmessagesjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.infrastructure\\persistence\\unitwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|solutionrelative:ecoride.infrastructure\\persistence\\unitwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FCF0FE6-807D-88AB-12F0-B96A2E1D2310}|EcoRide.Api\\EcoRide.Api.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FCF0FE6-807D-88AB-12F0-B96A2E1D2310}|EcoRide.Api\\EcoRide.Api.csproj|solutionrelative:ecoride.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 76,
+          "SelectedChildIndex": 33,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Api\\Program.cs",
+              "RelativeDocumentMoniker": "EcoRide.Api\\Program.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Api\\Program.cs",
+              "RelativeToolTip": "EcoRide.Api\\Program.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAIAwwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T03:15:57.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProcessOutboxMessagesJob.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\Outbox\\ProcessOutboxMessagesJob.cs",
+              "RelativeDocumentMoniker": "EcoRide.Infrastructure\\Persistence\\Outbox\\ProcessOutboxMessagesJob.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\Outbox\\ProcessOutboxMessagesJob.cs",
+              "RelativeToolTip": "EcoRide.Infrastructure\\Persistence\\Outbox\\ProcessOutboxMessagesJob.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T02:57:10.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitWork.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\UnitWork.cs",
+              "RelativeDocumentMoniker": "EcoRide.Infrastructure\\Persistence\\UnitWork.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\UnitWork.cs",
+              "RelativeToolTip": "EcoRide.Infrastructure\\Persistence\\UnitWork.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAIAwwEYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T00:24:18.907Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

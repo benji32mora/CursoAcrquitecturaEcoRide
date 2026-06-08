@@ -1,0 +1,8 @@
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Api\obj\Debug\net8.0\EcoRide.Api.csproj.AssemblyReference.cache
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Api\obj\Debug\net8.0\EcoRide.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Api\obj\Debug\net8.0\EcoRide.Api.AssemblyInfoInputs.cache
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Api\obj\Debug\net8.0\EcoRide.Api.AssemblyInfo.cs
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Api\obj\Debug\net8.0\EcoRide.Api.csproj.CoreCompileInputs.cache
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Api\obj\Debug\net8.0\EcoRide.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Api\obj\Debug\net8.0\EcoRide.Api.sourcelink.json
+C:\LuisG\Trabajos\GitHub\DigitalFinanceSystem\DigitalFinanceSystem\Membership\EcoRideSolution\EcoRide.Api\obj\Debug\net8.0\EcoRide.Api.MvcApplicationPartsAssemblyInfo.cs

@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "AppHost1\\AppHost1.csproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "EcoRide.Api\\EcoRide.Api.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      }
+    ]
+  }
+]

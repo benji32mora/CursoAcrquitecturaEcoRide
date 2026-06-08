@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="AppHost1/AppHost1.csproj" Id="0b9154ed-f699-4013-8936-bd2255533c1d" />
+  <Project Path="EcoRide.Api/EcoRide.Api.csproj" />
+  <Project Path="EcoRide.Application/EcoRide.Application.csproj" />
+  <Project Path="EcoRide.Domain.Test/EcoRide.Domain.Test.csproj" />
+  <Project Path="EcoRide.Domain/EcoRide.Domain.csproj" />
+  <Project Path="EcoRide.Infrastructure/EcoRide.Infrastructure.csproj" />
+  <Project Path="EcoRide.Shared/EcoRide.Shared.csproj" />
+</Solution>
