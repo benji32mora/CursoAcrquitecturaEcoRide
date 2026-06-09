@@ -1,12 +1,9 @@
-﻿using EcoRide.Application.Trips.Queries;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using EcoRide.Domain;
 
 namespace EcoRide.Application.Common.interfaces
 {
     public interface ITripQueries
     {
-        Task<TripDto?> GetByIdAsync(Guid Id, CancellationToken cancellationToken);
+        Task<Trip?> GetByIdAsync(Guid Id, CancellationToken cancellationToken);
     }
 }

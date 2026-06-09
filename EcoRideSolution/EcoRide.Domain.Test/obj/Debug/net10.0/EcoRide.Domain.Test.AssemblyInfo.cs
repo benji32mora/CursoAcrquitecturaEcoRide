@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EcoRide.Domain.Test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+330e4c5364ef1f1f50706e2a2f211c49873595f2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25b6aeb53a4ec5c320eab9c057340feea24569ed")]
 [assembly: System.Reflection.AssemblyProductAttribute("EcoRide.Domain.Test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EcoRide.Domain.Test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

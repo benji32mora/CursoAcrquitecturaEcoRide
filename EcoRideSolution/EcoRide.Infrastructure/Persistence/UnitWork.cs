@@ -1,10 +1,8 @@
-﻿using EcoRide.Application.Common.IntegrationEvents;
-using EcoRide.Application.Common.interfaces;
+﻿using EcoRide.Application.Common.interfaces;
 using EcoRide.Domain;
 using EcoRide.Infrastructure.Persistence.Outbox;
-using MassTransit;
-using MediatR;
 using Microsoft.EntityFrameworkCore;
+using StackExchange.Redis;
 using System.Text.Json;
 
 namespace EcoRide.Infrastructure.Persistence
@@ -12,12 +10,14 @@ namespace EcoRide.Infrastructure.Persistence
     public class UnitWork : IUnitWork
     {
 		private readonly EcoRideDBContext _context;
-		private readonly IPublishEndpoint _publishEndpoint;
+		private readonly IConnectionMultiplexer _redis;
+        //private readonly IPublishEndpoint _publishEndpoint;
 
-		public UnitWork(EcoRideDBContext context, IPublishEndpoint publishEndpoint)
+        public UnitWork(EcoRideDBContext context, IConnectionMultiplexer redis)//IPublishEndpoint publishEndpoint)
         {
             _context = context;
-            _publishEndpoint = publishEndpoint;
+			_redis = redis;
+            //_publishEndpoint = publishEndpoint;
         }
 
         public async Task<int> SaveChangeAsync(CancellationToken cancellationToken)
@@ -31,15 +31,7 @@ namespace EcoRide.Infrastructure.Persistence
 					.ToList();
 
 				//2 Mapeamos los evento de dominio a eventos deintegracion
-                var integrationEvents = entitiesWithEvents.SelectMany(e => e.DomainEvents)
-                .OfType<TripStartedDomainEvent>()
-                .Select(domainEvent => new TripStartedIntegrationEvent(
-                    domainEvent.TripId,
-                    domainEvent.UserId,
-                    domainEvent.VehicleType,
-                    DateTime.UtcNow
-                ))
-                .ToList();
+                var integrationEvents = entitiesWithEvents.SelectMany(e => e.DomainEvents).ToList();
 
                 //var domainEvents = entitiesWithEvents.SelectMany(e => e.DomainEvents).ToList();
 				//3 Limpiamis las colas de eventos de las entidades para evitar duplicados
@@ -60,15 +52,27 @@ namespace EcoRide.Infrastructure.Persistence
 					await _context.OutboxMessages.AddAsync(outboxMessage, cancellationToken);
 				}
 
-				//var result = await _context.SaveChangesAsync(cancellationToken);
-                //var result = await _context.SaveChangesAsync();
+				//1 Primero garantizamos la persistencia transacciona en Sql Server
 
-                //foreach (var integrationEvent in integrationEvents)
+				int result = await _context.SaveChangesAsync(cancellationToken);
+
+				//si la escritura en SQL fue exitosa, notificamos al worker
+				if (result > 0)
+				{
+					var db = _redis.GetDatabase();
+					await db.ListRightPushAsync("outbox_work_signal", "new_message");
+				}
+
+				//var result = await _context.SaveChangesAsync(cancellationToken);
+				//var result = await _context.SaveChangesAsync();
+
+				//foreach (var integrationEvent in integrationEvents)
 				//{
 				//	await _publishEndpoint.Publish(integrationEvent, cancellationToken);
 				//}
 
-				return await _context.SaveChangesAsync(cancellationToken);
+				//return await _context.SaveChangesAsync(cancellationToken);
+				return result;
 			}
 			catch (DbUpdateException ex)
 			{

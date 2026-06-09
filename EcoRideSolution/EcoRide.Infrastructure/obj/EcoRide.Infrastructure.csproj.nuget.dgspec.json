@@ -75,6 +75,14 @@
             "Microsoft.Extensions.DependencyInjection.Abstractions": {
               "target": "Package",
               "version": "[10.0.8, )"
+            },
+            "MongoDB.Driver": {
+              "target": "Package",
+              "version": "[3.8.1, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.11.0, )"
             }
           },
           "imports": [
@@ -779,6 +787,10 @@
             "Aspire.Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
               "version": "[13.4.0, )"
+            },
+            "Aspire.StackExchange.Redis": {
+              "target": "Package",
+              "version": "[13.3.5, )"
             },
             "Dapper": {
               "target": "Package",

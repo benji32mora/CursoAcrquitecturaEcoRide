@@ -6,7 +6,7 @@ namespace EcoRide.Application.Common.interfaces
     {
         Task AddAsync(Trip trip, CancellationToken cancellationToken);
 
-        Task<Trip?> GetByIdAsync(Guid id, CancellationToken cancellationToken);
+        Task Update(Trip trip, CancellationToken cancellationToken);
 
     }
 }

@@ -12,6 +12,7 @@ namespace EcoRide.Infrastructure.Persistence
 
         public DbSet<Trip> Trips { get; set; }
         public DbSet<OutboxMessage> OutboxMessages { get; set; }
+        public DbSet<ProcessedInboxMessage> ProcessedInboxMessages { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {

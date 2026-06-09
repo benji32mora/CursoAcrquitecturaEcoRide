@@ -76,6 +76,24 @@ namespace EcoRide.Infrastructure.Migrations
                     b.ToTable("OutboxMessages");
                 });
 
+            modelBuilder.Entity("EcoRide.Infrastructure.Persistence.Outbox.ProcessedInboxMessage", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<string>("MessageType")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("ProcessedOnUtc")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("ProcessedInboxMessages");
+                });
+
             modelBuilder.Entity("EcoRide.Domain.Trip", b =>
                 {
                     b.OwnsOne("EcoRide.Domain.Location", "CurrentLocation", b1 =>

@@ -11,9 +11,10 @@ namespace EcoRide.Infrastructure.Persistence.Repositories
             await context.Trips.AddAsync(trip, cancellationToken);
         }
 
-        public Task<Trip?> GetByIdAsync(Guid id, CancellationToken cancellationToken)
-        { 
-            throw new NotImplementedException();
+        public async Task Update(Trip trip, CancellationToken cancellationToken)
+        {
+            context.Trips.Update(trip);
         }
+
     }
 }

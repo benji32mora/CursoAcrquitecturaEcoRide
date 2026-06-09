@@ -3,16 +3,76 @@
   "WorkspaceRootPath": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.infrastructure\\persistence\\outbox\\processoutboxmessagesjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|solutionrelative:ecoride.infrastructure\\persistence\\outbox\\processoutboxmessagesjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.infrastructure\\persistence\\repositories\\triprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|solutionrelative:ecoride.infrastructure\\persistence\\repositories\\triprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FDCEB1F-8CB9-E5B0-BDC7-DED840AAEEA8}|EcoRide.Application\\EcoRide.Application.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.application\\common\\interfaces\\itriprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FDCEB1F-8CB9-E5B0-BDC7-DED840AAEEA8}|EcoRide.Application\\EcoRide.Application.csproj|solutionrelative:ecoride.application\\common\\interfaces\\itriprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FDCEB1F-8CB9-E5B0-BDC7-DED840AAEEA8}|EcoRide.Application\\EcoRide.Application.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.application\\trips\\handlers\\endtripcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FDCEB1F-8CB9-E5B0-BDC7-DED840AAEEA8}|EcoRide.Application\\EcoRide.Application.csproj|solutionrelative:ecoride.application\\trips\\handlers\\endtripcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FDCEB1F-8CB9-E5B0-BDC7-DED840AAEEA8}|EcoRide.Application\\EcoRide.Application.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.application\\trips\\consumers\\tripstartedcosumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FDCEB1F-8CB9-E5B0-BDC7-DED840AAEEA8}|EcoRide.Application\\EcoRide.Application.csproj|solutionrelative:ecoride.application\\trips\\consumers\\tripstartedcosumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF213BB-9C4C-489E-0874-10B7832AA88F}|EcoRide.Domain\\EcoRide.Domain.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.domain\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF213BB-9C4C-489E-0874-10B7832AA88F}|EcoRide.Domain\\EcoRide.Domain.csproj|solutionrelative:ecoride.domain\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FCF0FE6-807D-88AB-12F0-B96A2E1D2310}|EcoRide.Api\\EcoRide.Api.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FCF0FE6-807D-88AB-12F0-B96A2E1D2310}|EcoRide.Api\\EcoRide.Api.csproj|solutionrelative:ecoride.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.infrastructure\\trips\\dappertripqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|solutionrelative:ecoride.infrastructure\\trips\\dappertripqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.infrastructure\\persistence\\ecoridedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|solutionrelative:ecoride.infrastructure\\persistence\\ecoridedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF213BB-9C4C-489E-0874-10B7832AA88F}|EcoRide.Domain\\EcoRide.Domain.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.domain\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF213BB-9C4C-489E-0874-10B7832AA88F}|EcoRide.Domain\\EcoRide.Domain.csproj|solutionrelative:ecoride.domain\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.infrastructure\\persistence\\unitwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|solutionrelative:ecoride.infrastructure\\persistence\\unitwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9FCF0FE6-807D-88AB-12F0-B96A2E1D2310}|EcoRide.Api\\EcoRide.Api.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9FCF0FE6-807D-88AB-12F0-B96A2E1D2310}|EcoRide.Api\\EcoRide.Api.csproj|solutionrelative:ecoride.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.infrastructure\\persistence\\outbox\\processoutboxmessagesjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|solutionrelative:ecoride.infrastructure\\persistence\\outbox\\processoutboxmessagesjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B9154ED-F699-4013-8936-BD2255533C1D}|AppHost1\\AppHost1.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\apphost1\\apphost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B9154ED-F699-4013-8936-BD2255533C1D}|AppHost1\\AppHost1.csproj|solutionrelative:apphost1\\apphost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FCF0FE6-807D-88AB-12F0-B96A2E1D2310}|EcoRide.Api\\EcoRide.Api.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9FCF0FE6-807D-88AB-12F0-B96A2E1D2310}|EcoRide.Api\\EcoRide.Api.csproj|solutionrelative:ecoride.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FDCEB1F-8CB9-E5B0-BDC7-DED840AAEEA8}|EcoRide.Application\\EcoRide.Application.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.application\\trips\\commands\\endtripcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FDCEB1F-8CB9-E5B0-BDC7-DED840AAEEA8}|EcoRide.Application\\EcoRide.Application.csproj|solutionrelative:ecoride.application\\trips\\commands\\endtripcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.infrastructure\\persistence\\outbox\\processedinboxmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|solutionrelative:ecoride.infrastructure\\persistence\\outbox\\processedinboxmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.infrastructure\\persistence\\outbox\\inboxservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8D4A75-A5C9-036E-59C9-D65BC2E608FB}|EcoRide.Infrastructure\\EcoRide.Infrastructure.csproj|solutionrelative:ecoride.infrastructure\\persistence\\outbox\\inboxservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF213BB-9C4C-489E-0874-10B7832AA88F}|EcoRide.Domain\\EcoRide.Domain.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.domain\\tripenddomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF213BB-9C4C-489E-0874-10B7832AA88F}|EcoRide.Domain\\EcoRide.Domain.csproj|solutionrelative:ecoride.domain\\tripenddomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FDCEB1F-8CB9-E5B0-BDC7-DED840AAEEA8}|EcoRide.Application\\EcoRide.Application.csproj|c:\\luisg\\trabajos\\github\\digitalfinancesystem\\digitalfinancesystem\\membership\\ecoridesolution\\ecoride.application\\common\\integrationevents\\tripendintegrationevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FDCEB1F-8CB9-E5B0-BDC7-DED840AAEEA8}|EcoRide.Application\\EcoRide.Application.csproj|solutionrelative:ecoride.application\\common\\integrationevents\\tripendintegrationevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,8 +82,47 @@
       "DocumentGroups": [
         {
           "DockedWidth": 76,
-          "SelectedChildIndex": 33,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TripRepository.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\Repositories\\TripRepository.cs",
+              "RelativeDocumentMoniker": "EcoRide.Infrastructure\\Persistence\\Repositories\\TripRepository.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\Repositories\\TripRepository.cs",
+              "RelativeToolTip": "EcoRide.Infrastructure\\Persistence\\Repositories\\TripRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:09:39.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ITripRepository.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Application\\Common\\interfaces\\ITripRepository.cs",
+              "RelativeDocumentMoniker": "EcoRide.Application\\Common\\interfaces\\ITripRepository.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Application\\Common\\interfaces\\ITripRepository.cs",
+              "RelativeToolTip": "EcoRide.Application\\Common\\interfaces\\ITripRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:08:42.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Trip.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Domain\\Trip.cs",
+              "RelativeDocumentMoniker": "EcoRide.Domain\\Trip.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Domain\\Trip.cs",
+              "RelativeToolTip": "EcoRide.Domain\\Trip.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T19:09:02.333Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:144:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
@@ -154,40 +253,198 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 11,
+              "Title": "AppHost.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\AppHost1\\AppHost.cs",
+              "RelativeDocumentMoniker": "AppHost1\\AppHost.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\AppHost1\\AppHost.cs",
+              "RelativeToolTip": "AppHost1\\AppHost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:53:00.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Api\\Program.cs",
               "RelativeDocumentMoniker": "EcoRide.Api\\Program.cs",
               "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Api\\Program.cs",
               "RelativeToolTip": "EcoRide.Api\\Program.cs",
-              "ViewState": "AgIAAE8AAAAAAAAAAIAwwGgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAowKYAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-08T03:15:57.58Z"
+              "WhenOpened": "2026-06-08T03:15:57.58Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
+              "Title": "TripStartedCosumer.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Application\\Trips\\Consumers\\TripStartedCosumer.cs",
+              "RelativeDocumentMoniker": "EcoRide.Application\\Trips\\Consumers\\TripStartedCosumer.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Application\\Trips\\Consumers\\TripStartedCosumer.cs",
+              "RelativeToolTip": "EcoRide.Application\\Trips\\Consumers\\TripStartedCosumer.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAswDcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:20:25.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Location.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Domain\\Location.cs",
+              "RelativeDocumentMoniker": "EcoRide.Domain\\Location.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Domain\\Location.cs",
+              "RelativeToolTip": "EcoRide.Domain\\Location.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:03:38.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EcoRideDBContext.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\EcoRideDBContext.cs",
+              "RelativeDocumentMoniker": "EcoRide.Infrastructure\\Persistence\\EcoRideDBContext.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\EcoRideDBContext.cs",
+              "RelativeToolTip": "EcoRide.Infrastructure\\Persistence\\EcoRideDBContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T15:51:22.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DapperTripQueries.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Trips\\DapperTripQueries.cs",
+              "RelativeDocumentMoniker": "EcoRide.Infrastructure\\Trips\\DapperTripQueries.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Trips\\DapperTripQueries.cs",
+              "RelativeToolTip": "EcoRide.Infrastructure\\Trips\\DapperTripQueries.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T15:42:02.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UnitWork.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\UnitWork.cs",
+              "RelativeDocumentMoniker": "EcoRide.Infrastructure\\Persistence\\UnitWork.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\UnitWork.cs",
+              "RelativeToolTip": "EcoRide.Infrastructure\\Persistence\\UnitWork.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T00:24:18.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EndTripCommandHandler.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Application\\Trips\\Handlers\\EndTripCommandHandler.cs",
+              "RelativeDocumentMoniker": "EcoRide.Application\\Trips\\Handlers\\EndTripCommandHandler.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Application\\Trips\\Handlers\\EndTripCommandHandler.cs",
+              "RelativeToolTip": "EcoRide.Application\\Trips\\Handlers\\EndTripCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T14:43:43.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "EcoRide.Api\\appsettings.json",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Api\\appsettings.json",
+              "RelativeToolTip": "EcoRide.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-09T14:54:41.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "ProcessOutboxMessagesJob.cs",
               "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\Outbox\\ProcessOutboxMessagesJob.cs",
               "RelativeDocumentMoniker": "EcoRide.Infrastructure\\Persistence\\Outbox\\ProcessOutboxMessagesJob.cs",
               "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\Outbox\\ProcessOutboxMessagesJob.cs",
               "RelativeToolTip": "EcoRide.Infrastructure\\Persistence\\Outbox\\ProcessOutboxMessagesJob.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAAAD4AAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEQAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-08T02:57:10.709Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UnitWork.cs",
-              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\UnitWork.cs",
-              "RelativeDocumentMoniker": "EcoRide.Infrastructure\\Persistence\\UnitWork.cs",
-              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\UnitWork.cs",
-              "RelativeToolTip": "EcoRide.Infrastructure\\Persistence\\UnitWork.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAIAwwEYAAAAqAAAAAAAAAA==",
+              "DocumentIndex": 13,
+              "Title": "EndTripCommand.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Application\\Trips\\Commands\\EndTripCommand.cs",
+              "RelativeDocumentMoniker": "EcoRide.Application\\Trips\\Commands\\EndTripCommand.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Application\\Trips\\Commands\\EndTripCommand.cs",
+              "RelativeToolTip": "EcoRide.Application\\Trips\\Commands\\EndTripCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-08T00:24:18.907Z"
+              "WhenOpened": "2026-06-08T15:40:08.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TripEndIntegrationEvent.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Application\\Common\\IntegrationEvents\\TripEndIntegrationEvent.cs",
+              "RelativeDocumentMoniker": "EcoRide.Application\\Common\\IntegrationEvents\\TripEndIntegrationEvent.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Application\\Common\\IntegrationEvents\\TripEndIntegrationEvent.cs",
+              "RelativeToolTip": "EcoRide.Application\\Common\\IntegrationEvents\\TripEndIntegrationEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T14:40:57.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TripEndDomainEvent.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Domain\\TripEndDomainEvent.cs",
+              "RelativeDocumentMoniker": "EcoRide.Domain\\TripEndDomainEvent.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Domain\\TripEndDomainEvent.cs",
+              "RelativeToolTip": "EcoRide.Domain\\TripEndDomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T14:33:22.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "InboxService.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\Outbox\\InboxService.cs",
+              "RelativeDocumentMoniker": "EcoRide.Infrastructure\\Persistence\\Outbox\\InboxService.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\Outbox\\InboxService.cs",
+              "RelativeToolTip": "EcoRide.Infrastructure\\Persistence\\Outbox\\InboxService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T13:59:57.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProcessedInboxMessage.cs",
+              "DocumentMoniker": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\Outbox\\ProcessedInboxMessage.cs",
+              "RelativeDocumentMoniker": "EcoRide.Infrastructure\\Persistence\\Outbox\\ProcessedInboxMessage.cs",
+              "ToolTip": "C:\\LuisG\\Trabajos\\GitHub\\DigitalFinanceSystem\\DigitalFinanceSystem\\Membership\\EcoRideSolution\\EcoRide.Infrastructure\\Persistence\\Outbox\\ProcessedInboxMessage.cs",
+              "RelativeToolTip": "EcoRide.Infrastructure\\Persistence\\Outbox\\ProcessedInboxMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T13:09:33.445Z",
+              "EditorCaption": ""
             }
           ]
         }
